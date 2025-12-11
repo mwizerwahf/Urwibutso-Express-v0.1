@@ -1,0 +1,5 @@
+{
+  "name": "Urwibutso express v0.1",
+  "description": "A streamlined mobile-first web app for pre-ordering food at highway stops. Designed to minimize stop time by delivering food directly to the user's vehicle upon arrival.",
+  "requestFramePermissions": []
+}
